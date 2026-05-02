@@ -1,0 +1,12 @@
+factor,category,impact_type,benefit_score,risk_score,affected_groups,description
+Temporary job creation,Jobs,Positive,7,5,Construction workers; hospitality workers; young job seekers,World Cup preparation can create jobs in construction tourism transport and services but some jobs may disappear after the event.
+Long-term job quality,Jobs,Negative,4,7,Young workers; informal workers; service workers,The key risk is that jobs are temporary low-paid or concentrated in event-related sectors.
+Small business opportunity,Local Economy,Positive,8,4,Restaurants; cafes; guides; taxis; local shops,More visitors can benefit local businesses if they are included in tourism planning and not pushed aside by large firms.
+Large investor capture,Local Economy,Negative,3,7,Small businesses; informal vendors; local communities,Benefits may go mostly to large hotels developers and investors instead of small local businesses.
+Housing and rent pressure,Housing,Negative,3,8,Renters; students; low-income households; workers,Short-term tourism demand and city upgrades may increase pressure on housing and rents in host cities.
+Public space improvement,Urban Life,Positive,7,4,Residents; commuters; tourists; families,City upgrades can improve public spaces transport cleanliness and accessibility if designed for residents after the event.
+Image-first urban cleanup,Urban Life,Negative,2,8,Informal workers; migrants; homeless people; street vendors,Host cities may prioritize looking good for visitors over protecting vulnerable groups.
+Regional tourism spread,Regional Equity,Positive,6,5,Smaller cities; rural communities; local tourism operators,The World Cup could promote tourism beyond the usual destinations if Morocco actively markets different regions.
+Regional inequality,Regional Equity,Negative,3,8,Inland regions; rural communities; non-host cities,Benefits may concentrate in already-developed host cities while other regions receive less investment.
+National pride and soft power,Culture,Positive,8,3,General public; Moroccan diaspora; football fans,Hosting can create pride and strengthen Morocco's international image.
+Cost-of-living frustration,Daily Life,Negative,2,8,Households; commuters; low-income families,Public support may weaken if people feel groceries fuel rent and daily costs are more urgent than event spending.

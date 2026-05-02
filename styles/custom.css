@@ -1,0 +1,456 @@
+/* Theme variables */
+:root {
+    --page-bg: #e7e7e7;
+    --shell-bg: #ffffff;
+    --card-bg: #eeeeee;
+    --card-bg-2: #f3f3f3;
+    --text-main: #101010;
+    --text-muted: #555555;
+    --text-soft: #747474;
+    --border-soft: #dddddd;
+    --sidebar-bg: #000000;
+    --sidebar-pill: #262626;
+    --shadow-main: 0 28px 70px rgba(0, 0, 0, 0.14);
+    --shadow-card: 0 12px 28px rgba(0, 0, 0, 0.065);
+    --accent: #111111;
+    --accent-soft: #dddddd;
+}
+
+[data-theme="dark"],
+#theme-marker[data-theme="dark"]~.stApp,
+body:has(#theme-marker[data-theme="dark"]) {
+    --page-bg: #101010;
+    --shell-bg: #171717;
+    --card-bg: #222222;
+    --card-bg-2: #1e1e1e;
+    --text-main: #f4f4f4;
+    --text-muted: #b8b8b8;
+    --text-soft: #8f8f8f;
+    --border-soft: #2f2f2f;
+    --sidebar-bg: #000000;
+    --sidebar-pill: #2d2d2d;
+    --shadow-main: 0 28px 70px rgba(0, 0, 0, 0.35);
+    --shadow-card: 0 12px 28px rgba(0, 0, 0, 0.18);
+    --accent: #ffffff;
+    --accent-soft: #2b2b2b;
+}
+
+/* Global */
+html,
+body,
+[class*="css"] {
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.stApp {
+    background: var(--page-bg);
+    color: var(--text-main);
+}
+
+/* Keep Streamlit controls usable */
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+header {
+    background: transparent !important;
+}
+
+[data-testid="stToolbar"] {
+    visibility: visible;
+}
+
+[data-testid="stAppViewContainer"] {
+    background: var(--page-bg);
+}
+
+/* Main white dashboard shell */
+.block-container {
+    max-width: 1220px;
+    margin-top: 1.8rem;
+    margin-bottom: 2rem;
+    padding: 2rem 2rem 2.5rem 2rem;
+    background: var(--shell-bg);
+    border-radius: 34px;
+    box-shadow: var(--shadow-main);
+}
+
+/* Typography */
+h1 {
+    color: var(--text-main);
+    font-size: 2.35rem;
+    font-weight: 850;
+    letter-spacing: -0.05em;
+    margin-bottom: 0.25rem;
+}
+
+h2 {
+    color: var(--text-main);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+}
+
+h3 {
+    color: var(--text-main);
+    font-weight: 780;
+    letter-spacing: -0.03em;
+}
+
+p,
+li {
+    color: var(--text-muted);
+    line-height: 1.65;
+    font-size: 0.98rem;
+}
+
+[data-testid="stCaptionContainer"] {
+    color: var(--text-soft);
+    font-size: 0.92rem;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid var(--border-soft);
+    margin: 1.7rem 0;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: transparent;
+    border-right: none;
+}
+
+[data-testid="stSidebar"]>div {
+    background: var(--sidebar-bg);
+    border-radius: 28px;
+    margin: 1.4rem 0.7rem 1.4rem 0.7rem;
+    padding: 1.15rem 0.55rem;
+}
+
+[data-testid="stSidebar"] * {
+    color: #ffffff !important;
+}
+
+[data-testid="stSidebarNav"] {
+    padding-top: 1rem;
+}
+
+[data-testid="stSidebarNav"] li {
+    margin-bottom: 0.35rem;
+}
+
+[data-testid="stSidebarNav"] a {
+    border-radius: 16px;
+    padding: 0.7rem 0.9rem;
+    background: transparent;
+    font-weight: 650;
+}
+
+[data-testid="stSidebarNav"] a:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+[data-testid="stSidebarNav"] a[aria-current="page"] {
+    background: var(--sidebar-pill);
+}
+
+/* Top row */
+.top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1.2rem;
+    margin-bottom: 1.35rem;
+}
+
+.top-row h1 {
+    margin: 0;
+}
+
+.top-row p {
+    margin: 0.45rem 0 0 0;
+    color: var(--text-soft);
+}
+
+.fake-search {
+    min-width: 230px;
+    height: 44px;
+    background: var(--card-bg);
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0 1rem;
+    color: var(--text-soft);
+}
+
+.fake-search p {
+    margin: 0;
+    font-size: 0.85rem;
+}
+
+/* Main thesis card */
+.thesis-card {
+    background: var(--card-bg);
+    border-radius: 28px;
+    padding: 1.45rem 1.5rem;
+    min-height: 188px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    box-shadow: var(--shadow-card);
+}
+
+.thesis-card .eyebrow {
+    display: inline-flex;
+    padding: 0.32rem 0.72rem;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--text-main);
+    font-size: 0.78rem;
+    font-weight: 750;
+    margin-bottom: 0.8rem;
+}
+
+.thesis-card h2 {
+    font-size: 1.75rem;
+    margin: 0 0 0.65rem 0;
+}
+
+.thesis-card p {
+    max-width: 690px;
+    margin: 0;
+}
+
+.hero-orb {
+    min-width: 118px;
+    min-height: 118px;
+    border-radius: 32px;
+    background: var(--accent);
+    color: var(--shell-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.55rem;
+    font-weight: 850;
+    letter-spacing: -0.05em;
+}
+
+/* Dashboard cards */
+.dashboard-card,
+.soft-card,
+.big-hero,
+.mini-nav-card {
+    background: var(--card-bg);
+    border-radius: 22px;
+    padding: 1.1rem 1.15rem;
+    margin-bottom: 1rem;
+    box-shadow: var(--shadow-card);
+}
+
+.dashboard-card {
+    min-height: 118px;
+}
+
+.card-topline {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.6rem;
+    align-items: center;
+    color: var(--text-soft);
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.card-tag {
+    padding: 0.18rem 0.55rem;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--text-main);
+    font-size: 0.72rem;
+}
+
+.dashboard-card h3 {
+    font-size: 1.7rem;
+    margin: 0.55rem 0 0.35rem 0;
+}
+
+.dashboard-card p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.soft-card h4,
+.mini-nav-card h4 {
+    margin: 0 0 0.45rem 0;
+    color: var(--text-main);
+    font-size: 1rem;
+    font-weight: 780;
+}
+
+.soft-card p,
+.mini-nav-card p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 0.94rem;
+}
+
+.big-hero h3 {
+    margin-top: 0;
+    margin-bottom: 0.45rem;
+}
+
+.big-hero p {
+    margin-bottom: 0;
+}
+
+.mini-nav-card span {
+    width: 34px;
+    height: 34px;
+    border-radius: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--accent);
+    color: var(--shell-bg);
+    font-weight: 850;
+    margin-bottom: 0.85rem;
+}
+
+/* Metrics */
+[data-testid="stMetric"] {
+    background: var(--card-bg);
+    border: none;
+    border-radius: 20px;
+    padding: 1rem 1rem 0.9rem 1rem;
+    box-shadow: var(--shadow-card);
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--text-soft);
+    font-size: 0.84rem;
+    font-weight: 700;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--text-main);
+    font-weight: 850;
+    font-size: 1.55rem;
+}
+
+/* Buttons */
+.stButton>button {
+    background: var(--accent);
+    color: var(--shell-bg);
+    border: none;
+    border-radius: 999px;
+    padding: 0.55rem 1rem;
+    font-weight: 800;
+}
+
+.stButton>button:hover {
+    background: var(--text-main);
+    color: var(--shell-bg);
+}
+
+/* Alerts */
+[data-testid="stAlert"] {
+    border-radius: 20px;
+    border: none;
+    background: var(--card-bg);
+    color: var(--text-main);
+}
+
+/* Tables */
+[data-testid="stDataFrame"] {
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid var(--border-soft);
+}
+
+/* Charts */
+.js-plotly-plot,
+.stPlotlyChart {
+    background: var(--card-bg);
+    border-radius: 24px;
+    padding: 0.5rem;
+}
+
+/* Progress bar */
+[data-testid="stProgress"]>div>div {
+    background-color: var(--accent);
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+    .block-container {
+        padding: 1.2rem;
+        border-radius: 24px;
+        margin-top: 1rem;
+    }
+
+    .top-row {
+        flex-direction: column;
+    }
+
+    .fake-search {
+        width: 100%;
+        min-width: auto;
+    }
+
+    .thesis-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-orb {
+        min-width: 92px;
+        min-height: 92px;
+        border-radius: 24px;
+        font-size: 1.2rem;
+    }
+}
+
+/* Apply dark mode when the marker says dark */
+body:has(#theme-marker[data-theme="dark"]) {
+    --page-bg: #101010;
+    --shell-bg: #171717;
+    --card-bg: #222222;
+    --card-bg-2: #1e1e1e;
+    --text-main: #f4f4f4;
+    --text-muted: #b8b8b8;
+    --text-soft: #8f8f8f;
+    --border-soft: #2f2f2f;
+    --sidebar-bg: #000000;
+    --sidebar-pill: #2d2d2d;
+    --shadow-main: 0 28px 70px rgba(0, 0, 0, 0.35);
+    --shadow-card: 0 12px 28px rgba(0, 0, 0, 0.18);
+    --accent: #ffffff;
+    --accent-soft: #2b2b2b;
+}
+
+/* Remove Streamlit heading anchor/link icons */
+[data-testid="stHeaderActionElements"] {
+    display: none !important;
+}
+
+a[href^="#"] {
+    display: none !important;
+}
+
+.fake-search {
+    display: none !important;
+}
+
+/* Prevent Plotly charts from visually overflowing into nearby columns */
+.stPlotlyChart {
+    overflow: hidden !important;
+    border-radius: 24px;
+}
+
+/* Add breathing room between Streamlit columns */
+[data-testid="column"] {
+    padding-left: 0.35rem;
+    padding-right: 0.35rem;
+}

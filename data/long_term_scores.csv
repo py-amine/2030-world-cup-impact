@@ -1,0 +1,12 @@
+factor,category,score,weight,impact_direction,reason
+Tourism growth potential,Tourism,8,1.2,Positive,Morocco already has a strong tourism base and reached record arrivals before 2030.
+Tourism sustainability,Tourism,6,1.0,Positive,The benefit depends on whether visitors return after the tournament.
+Airport and rail legacy,Infrastructure,9,1.3,Positive,Transport infrastructure can remain useful for tourism business and residents after 2030.
+Stadium legacy,Infrastructure,4,0.9,Negative,Stadiums may be less useful after the event if they do not have strong everyday use.
+Investment pressure,Economy,5,1.2,Negative,Large infrastructure spending can create fiscal pressure if returns are weak.
+Job creation,Economy,6,1.0,Positive,Preparation can create jobs but many may be temporary.
+Cost of living pressure,Daily Life,3,1.3,Negative,Grocery fuel rent and transport concerns may make people more critical of event spending.
+Small business inclusion,Social Impact,6,1.0,Positive,Local businesses can benefit if they are included in tourism and city planning.
+Regional inequality risk,Social Impact,3,1.2,Negative,Benefits may concentrate in major host cities instead of spreading across the country.
+National image and pride,Culture,8,0.8,Positive,Hosting can strengthen Morocco's image and create national pride.
+Public service opportunity cost,Daily Life,4,1.1,Negative,Money and attention spent on World Cup preparation may compete with social needs.
