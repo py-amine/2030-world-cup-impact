@@ -10,6 +10,12 @@ Instead of only showing charts, this dashboard combines public data, reported fi
 
 ---
 
+## Live Dashboard
+
+[Open the live dashboard](https://2030-world-cup-impact.streamlit.app/)
+
+---
+
 ## Project Overview
 
 Morocco is preparing to co-host the 2030 FIFA World Cup with Spain and Portugal. The event can bring tourism growth, infrastructure investment, international visibility and national pride.
