@@ -16,13 +16,25 @@ Instead of only showing charts, this dashboard combines public data, reported fi
 
 ---
 
-## Project Overview
+## Dashboard Preview
 
-Morocco is preparing to co-host the 2030 FIFA World Cup with Spain and Portugal. The event can bring tourism growth, infrastructure investment, international visibility and national pride.
+### Project Overview
 
-However, mega-events can also create risks such as temporary jobs, regional inequality, cost-of-living pressure, event-focused spending and benefits concentrated in a few major cities.
+![Morocco 2030 Impact dashboard homepage](screenshots/dashboard-home.png)
 
-This dashboard analyzes both sides.
+The dashboard examines whether hosting the 2030 FIFA World Cup can create lasting value for Morocco through tourism, infrastructure, employment, local business growth, and improvements to daily life.
+
+### Data and Interpretation
+
+![Morocco unemployment analysis](screenshots/unemployment-analysis.png)
+
+Historical indicators are paired with interpretation to distinguish temporary event-related activity from sustainable, long-term development.
+
+### Long-Term Verdict
+
+![Morocco 2030 long-term verdict](screenshots/long-term-verdict.png)
+
+The final model balances potential benefits against economic and social risks, producing a conditional rather than purely optimistic conclusion.
 
 ---
 
